@@ -10,7 +10,7 @@ github-profile/
     └── banner.png     <- upload to assets/banner.png in that repo
 ```
 
-The README already has **LogeshITHub** filled in for links, stats cards and profile views, and **logesh24it@gmail.com** for email. LinkedIn / X badges are not included yet - send the handles and they can be added in one edit.
+The README already has **LogeshITHub** filled in for links, stats cards and profile views, **logesh24it@gmail.com** for email, LinkedIn (`logeshk-dotnet-developer`) and X (`logesh_it`). There are no placeholders left.
 
 ## Why the page looks plain right now
 
@@ -51,8 +51,8 @@ git push -u origin main
 
 ### 3. Optional extras
 
-- Want LinkedIn / X badges? Send your LinkedIn profile URL and X handle - they will be added next to the GitHub + Email badges.
-- Everything else in `README.md` is already filled in (no placeholders left).
+- LinkedIn / X / Email / GitHub badges are already in place.
+- Anything else in `README.md` is already filled in (no placeholders left).
 
 ### 4. Push AI-Roadmap-Projects so links work
 
