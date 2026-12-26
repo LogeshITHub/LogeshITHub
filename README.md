@@ -31,7 +31,7 @@ I'm a developer from Trichy, India - learning **AI from scratch** and sharing ev
 Instead of only watching courses, I follow a **10-project AI roadmap**: one topic at a time, one real project per topic, and I document what I learn, build and break along the way.
 
 - 🎯 **Goal:** become an AI / LLM engineer by building real projects
-- 📚 **Currently:** following my AI roadmap (Python + Math → Machine Learning → Deep Learning → LLMs → Agents → MLOps)
+- ✅ **Roadmap:** completed all 10 AI roadmap projects (Python + Math → ML → DL → LLMs → Agents → MLOps) - now building daily practice projects and sharing every step
 - 🛠️ **Daily habit:** learn one topic → build a small project → write notes → share the lesson
 - 💬 **Ask me about:** Python, ML fundamentals, RAG basics, learning in public
 - ⚡ **Belief:** consistency beats intensity - one project at a time
@@ -45,35 +45,46 @@ Instead of only watching courses, I follow a **10-project AI roadmap**: one topi
 
 | # | Project | What I learn & build | Status |
 |:-:|---------|----------------------|:------:|
-| 01 | [Python + Math Foundation](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/01_python_math_foundation) | Python basics, engineering habits, linear algebra, calculus, probability, statistics | 🔄 |
-| 02 | [Data Science](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/02_data_science) | Cleaning, NumPy, Pandas, SQL, feature engineering, EDA, visualization | ⬜ |
-| 03 | [Machine Learning](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/03_machine_learning) | Regression, classification, imbalance, CV, unsupervised, SHAP, tuning | ⬜ |
-| 04 | [Deep Learning](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/04_deep_learning) | Backprop, optimizers, regularization, PyTorch, CNNs, RNNs, autoencoders | ⬜ |
-| 05 | [NLP & Transformers](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/05_nlp_transformers) | Tokenization, embeddings, attention, Transformer, LLM decoding, Hugging Face | ⬜ |
-| 06 | [LLM Engineering & RAG](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/06_llm_rag) | Prompting, embeddings, vector search, RAG pipeline, evals, safety | ⬜ |
-| 07 | [Generative AI](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/07_generative_ai) | GANs, VAEs, diffusion, conditioning (ControlNet/LoRA), multimodal, evaluation | ⬜ |
-| 08 | [Agentic AI](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/08_agentic_ai) | ReAct, tools, MCP, memory, multi-agent, frameworks, safety, evaluation | ⬜ |
-| 09 | [MLOps & Deployment](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/09_mlops_deployment) | Experiment tracking, FastAPI serving, Docker, tests, monitoring, drift, LLMOps | ⬜ |
-| 10 | [Advanced AI - RL & RLHF](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/10_advanced_ai) | MDP, Q-learning, DQN, policy gradients, PPO, reward modelling, DPO | ⬜ |
+| 01 | [Python + Math Foundation](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/01_python_math_foundation) | Python basics, engineering habits, linear algebra, calculus, probability, statistics | ✅ |
+| 02 | [Data Science](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/02_data_science) | Cleaning, NumPy, Pandas, SQL, feature engineering, EDA, visualization | ✅ |
+| 03 | [Machine Learning](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/03_machine_learning) | Regression, classification, imbalance, CV, unsupervised, SHAP, tuning | ✅ |
+| 04 | [Deep Learning](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/04_deep_learning) | Backprop, optimizers, regularization, PyTorch, CNNs, RNNs, autoencoders | ✅ |
+| 05 | [NLP & Transformers](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/05_nlp_transformers) | Tokenization, embeddings, attention, Transformer, LLM decoding, Hugging Face | ✅ |
+| 06 | [LLM Engineering & RAG](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/06_llm_rag) | Prompting, embeddings, vector search, RAG pipeline, evals, safety | ✅ |
+| 07 | [Generative AI](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/07_generative_ai) | GANs, VAEs, diffusion, conditioning (ControlNet/LoRA), multimodal, evaluation | ✅ |
+| 08 | [Agentic AI](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/08_agentic_ai) | ReAct, tools, MCP, memory, multi-agent, frameworks, safety, evaluation | ✅ |
+| 09 | [MLOps & Deployment](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/09_mlops_deployment) | Experiment tracking, FastAPI serving, Docker, tests, monitoring, drift, LLMOps | ✅ |
+| 10 | [Advanced AI - RL & RLHF](https://github.com/LogeshITHub/AI-Roadmap-Projects/tree/main/10_advanced_ai) | MDP, Q-learning, DQN, policy gradients, PPO, reward modelling, DPO | ✅ |
 
-<sub>Status: 🔄 in progress · ✅ done · ⬜ not started - I update this table as I go.</sub>
+<sub>Status: ✅ done - all 10 roadmap projects completed (study guide + runnable code + practice). New daily practice projects are added to <a href="https://github.com/LogeshITHub?tab=repositories">my repositories</a>.</sub>
 
 ---
 
 ## 🧰 Tech Stack
 
-**Languages & Data**
+**Languages & Web**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HCL](https://img.shields.io/badge/HCL%20Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+
+**Frameworks & Apps**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**AI / ML & Data**
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-
-**Machine Learning & Deep Learning**
-
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -86,15 +97,17 @@ Instead of only watching courses, I follow a **10-project AI roadmap**: one topi
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Vector Search](https://img.shields.io/badge/Vector%20Search-38BDF8?style=for-the-badge&logo=databricks&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-6D28D9?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![Diffusers](https://img.shields.io/badge/Generative%20AI-A78BFA?style=for-the-badge&logo=huggingface&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-A78BFA?style=for-the-badge&logo=huggingface&logoColor=white)
 
-**MLOps & Tools**
+**DevOps, MLOps & Tools**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
@@ -132,20 +145,23 @@ Instead of only watching courses, I follow a **10-project AI roadmap**: one topi
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Roadmap Progress & What's Next
 
 ```text
-AI Roadmap 2026
-├── 01 Python + Math        -> in progress
-├── 02 Data Science         -> next
-├── 03 Machine Learning     -> next
-├── 04 Deep Learning        -> next
-├── 05 NLP & Transformers   -> next
-├── 06 LLM Engineering & RAG
-├── 07 Generative AI
-├── 08 Agentic AI
-├── 09 MLOps & Deployment
-└── 10 RL, RLHF & Advanced AI
+AI Roadmap 2026 - COMPLETED
+├── 01 Python + Math           -> done
+├── 02 Data Science            -> done
+├── 03 Machine Learning        -> done
+├── 04 Deep Learning           -> done
+├── 05 NLP & Transformers      -> done
+├── 06 LLM Engineering & RAG   -> done
+├── 07 Generative AI           -> done
+├── 08 Agentic AI              -> done
+├── 09 MLOps & Deployment      -> done
+└── 10 RL, RLHF & Advanced AI  -> done
+
+Next: daily practice projects
+└── build -> document -> share in public
 ```
 
 I also keep a [Tech Radar](https://github.com/LogeshITHub/AI-Roadmap-Projects/blob/main/TECH_RADAR.md) to follow new AI updates without losing focus.
